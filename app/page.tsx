@@ -76,15 +76,15 @@ function AnimatedAmount() {
 
   return (
     <div
-      className="mt-4 inline-flex items-start justify-center text-5xl font-semibold tracking-tight text-emerald-500 sm:text-6xl"
+      className="mt-6 inline-flex items-start justify-center text-6xl font-bold tracking-tight text-emerald-500 sm:text-7xl"
       aria-label={`Total potential grant available up to $${formatted}`}
     >
-      <span className="mr-1 text-3xl sm:text-4xl">$</span>
+      <span className="mr-2 text-3xl sm:text-5xl">$</span>
       <span>{whole}</span>
-      <span className="ml-1 mt-1 text-base font-semibold text-emerald-500/80 sm:text-lg">
+      <span className="ml-1.5 mt-2 text-lg font-bold text-emerald-500/70 sm:text-2xl">
         .
       </span>
-      <span className="mt-1 text-base font-medium text-slate-400 sm:text-lg">
+      <span className="mt-2 text-lg font-semibold text-slate-400 sm:text-2xl">
         {fraction}
       </span>
     </div>
@@ -238,7 +238,7 @@ export default function Home() {
           initial="hidden"
           animate="visible"
           variants={containerVariants}
-          className="w-full max-w-3xl rounded-3xl bg-white/70 px-5 py-8 shadow-[0_18px_60px_rgba(15,23,42,0.08)] ring-1 ring-slate-200/80 backdrop-blur-xl sm:px-8 sm:py-10"
+          className="w-full max-w-5xl rounded-3xl bg-white/70 px-6 py-10 shadow-[0_20px_70px_rgba(15,23,42,0.12)] ring-1 ring-slate-200/80 backdrop-blur-xl sm:px-10 sm:py-14 lg:px-14 lg:py-16"
           aria-label="Grant matching experience landing"
         >
           <div className="flex flex-col items-center text-center">
@@ -246,14 +246,14 @@ export default function Home() {
 
             <motion.h1
               variants={itemVariants}
-              className="mt-6 max-w-xl text-balance text-3xl font-semibold tracking-tight text-slate-900 sm:text-4xl md:text-[2.6rem]"
+              className="mt-6 max-w-2xl text-balance text-4xl font-bold tracking-tight text-slate-900 sm:text-5xl md:text-6xl"
             >
               Looking to earn your degree?
             </motion.h1>
 
             <motion.p
               variants={itemVariants}
-              className="mt-4 text-[11px] font-semibold uppercase tracking-[0.22em] text-slate-500"
+              className="mt-5 text-xs font-bold uppercase tracking-[0.24em] text-slate-500"
             >
               Total potential grant available up to
             </motion.p>
@@ -264,13 +264,12 @@ export default function Home() {
 
             <motion.div
               variants={itemVariants}
-              className="mt-5 w-full max-w-xl rounded-2xl bg-white/95 px-4 py-4 text-left shadow-sm ring-1 ring-slate-200/90"
+              className="mt-6 w-full max-w-2xl rounded-2xl bg-sky-50 px-5 py-5 text-left ring-1 ring-sky-200/90 border-l-4 border-sky-400"
             >
               <div className="flex items-start gap-3">
-                <div className="mt-0.5 h-8 w-0.5 rounded-full bg-gradient-to-b from-sky-400 to-emerald-400" />
-                <p className="text-sm text-slate-600">
+                <p className="text-sm font-medium text-sky-900">
                   Match with a{" "}
-                  <span className="font-semibold text-sky-600">perfect school</span>{" "}
+                  <span className="font-bold text-sky-600">perfect school</span>{" "}
                   then see if you qualify.
                 </p>
               </div>
@@ -280,13 +279,13 @@ export default function Home() {
           <motion.div
             variants={itemVariants}
             className="mt-9 flex items-center gap-3 text-xs font-semibold uppercase tracking-[0.2em] text-slate-500"
-          >
+          >12 flex items-center gap-4 text-xs font-
             <div className="h-px flex-1 bg-slate-200" />
             <span>Process Overview</span>
             <div className="h-px flex-1 bg-slate-200" />
           </motion.div>
 
-          <div className="mt-5 grid gap-4 sm:grid-cols-3">
+          <div className="mt-7 grid gap-4 sm:grid-cols-3">
             <ProcessCard
               step={1}
               title="Answer"
@@ -306,18 +305,18 @@ export default function Home() {
 
           <motion.div
             variants={itemVariants}
-            className="mt-9 flex flex-col items-center text-center"
+            className="mt-12 flex flex-col items-center text-center"
           >
             <motion.button
               type="button"
-              whileHover={{ y: -2, boxShadow: "0 18px 45px rgba(22,163,74,0.45)" }}
-              whileTap={{ y: 0, scale: 0.98, boxShadow: "0 10px 25px rgba(22,163,74,0.4)" }}
-              className="inline-flex w-full items-center justify-center gap-3 rounded-full bg-gradient-to-r from-emerald-500 via-emerald-400 to-lime-400 px-8 py-3.5 text-sm font-semibold uppercase tracking-[0.18em] text-white shadow-[0_18px_40px_rgba(22,163,74,0.5)] transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-400 focus-visible:ring-offset-2 focus-visible:ring-offset-slate-50 sm:w-auto"
+              whileHover={{ y: -4, boxShadow: "0 30px 65px rgba(22,163,74,0.55)" }}
+              whileTap={{ y: 0, scale: 0.96, boxShadow: "0 15px 40px rgba(22,163,74,0.45)" }}
+              className="w-full inline-flex items-center justify-center gap-3 rounded-2xl bg-gradient-to-r from-emerald-500 via-emerald-400 to-lime-400 px-10 py-6 text-lg font-bold uppercase tracking-[0.15em] text-white shadow-[0_24px_60px_rgba(22,163,74,0.6)] transition-all focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-400 focus-visible:ring-offset-2 focus-visible:ring-offset-white"
               aria-label="Get started now. Takes less than 2 minutes."
             >
               <span>Get Started Now</span>
-              <span aria-hidden="true" className="flex h-5 w-5 items-center justify-center rounded-full bg-white/15">
-                <svg viewBox="0 0 24 24" className="h-3.5 w-3.5">
+              <span aria-hidden="true" className="flex h-6 w-6 items-center justify-center rounded-full bg-white/15">
+                <svg viewBox="0 0 24 24" className="h-4 w-4">
                   <path
                     fill="currentColor"
                     d="M8.47 5.47a.75.75 0 0 1 1.06 0l6 6a.75.75 0 0 1 0 1.06l-6 6a.75.75 0 1 1-1.06-1.06L13.94 12 8.47 6.53a.75.75 0 0 1 0-1.06Z"
@@ -326,7 +325,7 @@ export default function Home() {
               </span>
             </motion.button>
 
-            <p className="mt-2 text-[10px] font-semibold uppercase tracking-[0.28em] text-emerald-700/90">
+            <p className="mt-3 text-xs font-bold uppercase tracking-[0.25em] text-emerald-700">
               Takes less than 2 minutes
             </p>
           </motion.div>
