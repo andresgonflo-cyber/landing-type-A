@@ -238,10 +238,9 @@ export default function Home() {
           initial="hidden"
           animate="visible"
           variants={containerVariants}
-          className="w-full max-w-5xl rounded-3xl bg-white/70 px-6 py-10 shadow-[0_20px_70px_rgba(15,23,42,0.12)] ring-1 ring-slate-200/80 backdrop-blur-xl sm:px-10 sm:py-14 lg:px-14 lg:py-16"
+          className="w-full max-w-2xl flex flex-col items-center text-center"
           aria-label="Grant matching experience landing"
         >
-          <div className="flex flex-col items-center text-center">
             <BadgePill location="Valle del Cauca Department" />
 
             <motion.h1
@@ -274,12 +273,11 @@ export default function Home() {
                 </p>
               </div>
             </motion.div>
-          </div>
 
           <motion.div
             variants={itemVariants}
-            className="mt-9 flex items-center gap-3 text-xs font-semibold uppercase tracking-[0.2em] text-slate-500"
-          >12 flex items-center gap-4 text-xs font-
+            className="mt-12 flex items-center gap-4 text-xs font-bold uppercase tracking-[0.2em] text-slate-500"
+          >
             <div className="h-px flex-1 bg-slate-200" />
             <span>Process Overview</span>
             <div className="h-px flex-1 bg-slate-200" />
